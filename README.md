@@ -11,7 +11,29 @@ A responsive anthropometric and nutritional screening calculator. Built with Pyt
 - Individual interpretation, formula and reference for every result; integrated screening summary; downloadable multipage PDF.
 - Fictional demo, input validation, responsive layout and server-side recalculation for PDF consistency.
 
-![NutriMetrics Web Application](docs\images\nutrimetricsWEB.png)
+## Application Preview
+
+<p align="center">
+  <img src="docs/images/nutrimetricsWEB.png"
+       alt="NutriMetrics Web Application"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>NutriMetrics — Anthropometric and Nutritional Risk Assessment Dashboard</em>
+</p>
+
+## PDF Report Preview
+
+<p align="center">
+  <img src="docs/images/PDFreport.png"
+       alt="NutriMetrics PDF report"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>NutriMetrics — Anthropometric and Nutritional Risk Assessment Report</em>
+</p>
 
 ## Quick start
 1. Install Python 3.12 and the Python development workload through Visual Studio Installer. Install Git if needed.
