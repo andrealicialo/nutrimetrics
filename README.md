@@ -55,7 +55,7 @@ For IDE debugging, select the `.venv` interpreter and `app.py` as startup file i
 Free acces
 https://nutrimetrics-t6a6.onrender.com/
 
-If you customized this website, follow these steps above to deploy your service:
+If you customized this website, follow these steps bellow to deploy your service:
 
 Option A: Dashboard > New > Blueprint, connect the GitHub repository and review the included `render.yaml` before applying. Option B: New > Web Service, connect the repository and branch `main`, use Python runtime, project root (blank if repository root), and these commands:
 
